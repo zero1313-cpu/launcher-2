@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="applications"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_apps_short"
+        android:shortcutLongLabel="@string/shortcut_apps_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.karal.terminalos"
+            android:targetClass="com.karal.terminalos.MainActivity">
+            <extra android:name="karal_screen" android:value="apps" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="device_info"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_sys_short"
+        android:shortcutLongLabel="@string/shortcut_sys_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.karal.terminalos"
+            android:targetClass="com.karal.terminalos.MainActivity">
+            <extra android:name="karal_screen" android:value="device" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="settings"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_config_short"
+        android:shortcutLongLabel="@string/shortcut_config_long"
+        android:icon="@mipmap/ic_launcher">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.karal.terminalos"
+            android:targetClass="com.karal.terminalos.MainActivity">
+            <extra android:name="karal_screen" android:value="settings" />
+        </intent>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,2 @@
+# Keep default rules. Add project-specific rules here if minification is enabled.
+-keep class com.karal.terminalos.** { *; }

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Karal Terminal OS</string>
+    <string name="notification_listener_label">Karal Terminal OS Notifications</string>
+    <string name="shortcut_apps_short">Apps</string>
+    <string name="shortcut_apps_long">Open applications</string>
+    <string name="shortcut_sys_short">System</string>
+    <string name="shortcut_sys_long">Device information</string>
+    <string name="shortcut_config_short">Config</string>
+    <string name="shortcut_config_long">Launcher settings</string>
+</resources>

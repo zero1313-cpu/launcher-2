@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle subtle -->
+    <path
+        android:fillColor="#001A00"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    <!-- Terminal prompt >_ -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M32,38 L46,50 L32,62 L32,56 L40,50 L32,44 Z"/>
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M50,58 L74,58 L74,64 L50,64 Z"/>
+    <!-- Top bar dots -->
+    <path android:fillColor="#00FF66" android:pathData="M30,30 L78,30 L78,32 L30,32 Z"/>
+    <path android:fillColor="#003300" android:pathData="M30,32 L78,32 L78,74 L30,74 Z" android:strokeWidth="0"/>
+    <!-- Border -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00FF66"
+        android:strokeWidth="2"
+        android:pathData="M28,28 L80,28 L80,76 L28,76 Z"/>
+    <!-- Re-draw prompt inside box -->
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M36,42 L48,52 L36,62 L36,57 L43,52 L36,47 Z"/>
+    <path
+        android:fillColor="#00FF66"
+        android:pathData="M52,58 L70,58 L70,62 L52,62 Z"/>
+</vector>
