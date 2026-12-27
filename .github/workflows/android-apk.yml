@@ -55,6 +55,9 @@ jobs:
           echo "ANDROID_SDK_ROOT=${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
           java -version
 
+      - name: Clean build outputs
+        run: ./gradlew clean --stacktrace
+
       - name: Run Gradle validation
         run: ./gradlew :app:help :app:tasks --all --stacktrace > /dev/null
 
