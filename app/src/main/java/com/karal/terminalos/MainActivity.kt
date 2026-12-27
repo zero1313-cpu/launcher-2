@@ -1,5 +1,6 @@
 package com.karal.terminalos
 
+import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
@@ -108,10 +109,10 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    override fun onNewIntent(intent: android.content.Intent?) {
+    override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        pendingRoute = intent?.getStringExtra(EXTRA_SCREEN)
+        pendingRoute = intent.getStringExtra(EXTRA_SCREEN)
     }
 }
 
